@@ -1,0 +1,23 @@
+miRNA,type,promotes,downregulates,expression,target
+miR-22-3p,tumor suppressor,apoptosis,,down,AKT2
+miR-296-5p,tumor suppressor,,"cell proliferation, invasion, migration",down,AKT2
+miR-185,tumor suppressor,autophagy,,down,AKT1
+miR-187,tumor suppressor,therapeutic potential,"cell growth, invasion",down,IGF1R
+miR-497,tumor suppressor,therapeutic potential,"cell growth, invasion",down,IGF1R
+miR-99a,tumor suppressor,therapeutic potential,"cell growth, invasion",down,IGF1R
+miR-592,tumor suppressor,therapeutic potential,"cell growth, invasion",down,IGF1R
+miR-497,tumor suppressor,therapeutic potential,"cell growth, invasion",down,mTOR
+miR-99a,tumor suppressor,therapeutic potential,"cell growth, invasion",down,mTOR
+miR-758-3p,tumor suppressor,"expression of p53, AKT, PRAS40","cell proliferation, migration, invasion",down,mTOR
+miR-199a-3p,tumor suppressor,,resistance,down,mTOR
+miR-139-5p,tumor suppressor,,cell proliferation,down,PDK1
+miR-181a,oncogenic,"cell proliferation,invasion, survival",,up,PTEN
+miR-155-5p,oncogenic,"cell proliferation,invasion, survival",,up,PTEN
+miR-25,oncogenic,"cell proliferation,invasion, survival",,up,PTEN
+miR-429,oncogenic,"cell migration, invasion",,up,PTEN
+miR-758-3p,tumor suppressor,"expression of p53, AKT, PRAS40","cell proliferation, migration, invasion",down,MDM2
+miR-223,tumor suppressor,apoptosis,cell growth,down,Rab1
+miR-33a,oncogenic,cell growth,apoptosis,up,PPARα
+miR-302d,oncogenic,"cell growth, migration",apoptosis,up,TGFβR2
+miR-23b,oncogenic,"cell proliferation, metastasis",,up,ST7L
+miR-148a,tumor suppressor,hepatocyte differentiation,"tumorigencity, stem cell maintainance",down,IKKα
